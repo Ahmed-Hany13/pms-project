@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "description": "Smart Device",
+        "price": "45000",
+        "image": null
+    },
+    {
+        "id": 2,
+        "name": "AirPods",
+        "description": "Isolate Sound",
+        "price": "2000",
+        "image": null
+    },
+    {
+        "id": 3,
+        "name": "Oppo F9",
+        "description": "Smart Device",
+        "price": "5000",
+        "image": null
+    },
+    {
+        "id": 4,
+        "name": "Iphone 11",
+        "description": "Smart Phone",
+        "price": "12000",
+        "image": null
+    }
+]
